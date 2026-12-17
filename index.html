@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>grattispåfödelsedagen 💌</title>
+<meta name="claude:search" content="En romantisk, estetisk sida på svenska med glasaktiga kort, flytande hjärtan och gnistor. Man öppnar ett kuvert, läser ett brev som skrivs ut, svarar på Älskar du mig (nej-knappen går inte att trycka) och får konfetti, hjärtregn och musik. Liknar en valentine-sida.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital@0;1&display=swap">
+<style>
+:root{--a:#ff7eb3;--b:#ffb199;--c:#c9a7ff;--ink:#4b1233;--glass:rgba(255,255,255,.35);--edge:rgba(255,255,255,.6);--btn1:#ff4f8b;--btn2:#ff8fa3;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--a:#7a1b4d;--b:#3b1646;--c:#1d1038;--ink:#ffe6ef;--glass:rgba(255,255,255,.1);--edge:rgba(255,255,255,.25)}}
+:root[data-theme="dark"]{--a:#7a1b4d;--b:#3b1646;--c:#1d1038;--ink:#ffe6ef;--glass:rgba(255,255,255,.1);--edge:rgba(255,255,255,.25)}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{background:linear-gradient(135deg,var(--a),var(--b),var(--c));background-size:300% 300%;animation:bg 14s ease infinite;color:var(--ink);font-family:"Playfair Display",Georgia,serif;overflow:hidden}
+@keyframes bg{50%{background-position:100% 100%}}
+.orb{position:fixed;border-radius:50%;filter:blur(50px);opacity:.55;animation:drift 12s ease-in-out infinite alternate;pointer-events:none}
+.o1{width:260px;height:260px;background:#fff;top:-60px;left:-60px}
+.o2{width:300px;height:300px;background:var(--c);bottom:-80px;right:-80px;animation-delay:-5s}
+@keyframes drift{to{transform:translate(60px,50px) scale(1.2)}}
+#bgh{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.fh{position:absolute;bottom:-40px;opacity:.5;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) translateX(30px) rotate(40deg);opacity:0}}
+.page{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:24px;z-index:2}
+.page.on{display:flex;animation:in .8s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(24px) scale(.97);filter:blur(6px)}}
+h1{font-family:"Great Vibes","Brush Script MT",cursive;font-weight:400;font-size:clamp(40px,11vw,64px);margin:0;line-height:1.1;text-shadow:0 2px 18px rgba(255,255,255,.6)}
+.glass{background:var(--glass);border:1px solid var(--edge);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:24px;box-shadow:0 12px 40px rgba(120,20,70,.25)}
+button{font:inherit;font-style:italic;font-size:18px;padding:13px 34px;border:0;border-radius:999px;background:linear-gradient(135deg,var(--btn1),var(--btn2));color:#fff;cursor:pointer;box-shadow:0 6px 20px rgba(255,79,139,.5);position:relative;overflow:hidden;transition:transform .2s}
+button:active{transform:scale(.94)}
+button.pulse{animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,79,139,.6)}100%{box-shadow:0 0 0 22px rgba(255,79,139,0)}}
+button::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 3s infinite}
+@keyframes shine{to{left:140%}}
+.env{font-size:96px;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 10px 18px rgba(120,20,70,.35))}
+@keyframes float{50%{transform:translateY(-14px) rotate(4deg)}}
+.paper{max-width:430px;width:100%;box-sizing:border-box;padding:30px 26px;font-size:18px;line-height:1.75;text-align:left;min-height:260px;max-height:62vh;overflow-y:auto;transform:rotate(-1deg)}
+.paper b{display:block;font-family:"Great Vibes",cursive;font-weight:400;font-size:34px;margin-bottom:8px}
+.cur{display:inline-block;width:2px;height:1em;background:var(--ink);vertical-align:-2px;animation:bl 1s infinite}
+@keyframes bl{50%{opacity:0}}
+.row{display:flex;gap:20px;align-items:center;justify-content:center;min-height:60px}
+#no{background:linear-gradient(135deg,#9a8fa8,#b9b0c4);box-shadow:0 4px 12px rgba(0,0,0,.2)}
+#no::after{display:none}
+.big{font-size:72px;animation:beat 1.1s infinite}
+@keyframes beat{15%{transform:scale(1.2)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+.fx{position:fixed;pointer-events:none;z-index:9}
+.fall{top:-40px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(112vh) rotate(420deg)}}
+.spark{animation:sp .8s ease-out forwards}
+@keyframes sp{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+.rg{display:flex;gap:6px;font-size:22px}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div id="bgh"></div>
+
+<section class="page on" id="p1">
+<div class="env" id="env">💌</div>
+<h1>Du är det bästa som har hänt mig</h1>
+<button class="pulse" id="b1">Tryck för att fortsätta</button>
+</section>
+
+<section class="page" id="p2">
+<div class="paper glass"><b>Till min älskade Rahaf.</b><span id="txt"></span><span class="cur"></span></div>
+<button id="b2" style="visibility:hidden">Fortsätt</button>
+</section>
+
+<section class="page" id="p3">
+<div class="big">🥺</div>
+<h1>Älskar du mig?</h1>
+<div class="row"><button id="yes" class="pulse">Ja ❤️</button><button id="no" type="button">Nej 😠</button></div>
+</section>
+
+<section class="page" id="p4">
+<div class="big">💖</div>
+<h1>Jag hoppades på att du skulle säga så</h1>
+<div class="rg">✨💗✨</div>
+</section>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+function show(n){document.querySelectorAll('.page').forEach(function(p){p.classList.remove('on')});$(n).classList.add('on')}
+
+/* flytande bakgrundshjärtan */
+(function(){var e=['💗','💕','✨','🤍','💖','🌸'],h=$('bgh');
+for(var i=0;i<16;i++){var s=document.createElement('div');s.className='fh';s.textContent=e[i%e.length];
+s.style.left=Math.random()*100+'vw';s.style.fontSize=14+Math.random()*24+'px';
+s.style.animationDuration=9+Math.random()*10+'s';s.style.animationDelay=-Math.random()*14+'s';h.appendChild(s)}})();
+
+/* gnistor som följer fingret/musen */
+var last=0;
+function trail(x,y){var n=Date.now();if(n-last<45)return;last=n;burst(x,y,3,['✨','💗','⭐'],40)}
+function burst(x,y,n,em,r){for(var i=0;i<n;i++){var s=document.createElement('div');s.className='fx spark';
+s.textContent=em[i%em.length];s.style.left=x+'px';s.style.top=y+'px';s.style.fontSize=10+Math.random()*14+'px';
+var a=Math.random()*6.28,d=r*(.4+Math.random());s.style.setProperty('--x',Math.cos(a)*d+'px');s.style.setProperty('--y',Math.sin(a)*d+'px');
+document.body.appendChild(s);setTimeout(function(el){el.remove()}.bind(null,s),900)}}
+addEventListener('pointermove',function(e){trail(e.clientX,e.clientY)});
+addEventListener('pointerdown',function(e){burst(e.clientX,e.clientY,8,['💖','✨','💕'],90)});
+
+/* musik */
+var ac,playing=false,step=0;
+var notes=[392,494,587,784,659,587,494,440,523,659,784,659,587,523,494,440];
+function tone(f,t,d,v){var o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f;
+g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.04);g.gain.exponentialRampToValueAtTime(.001,t+d);
+o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d)}
+function startMusic(){if(playing)return;
+try{ac=new (window.AudioContext||window.webkitAudioContext)();playing=true;
+setInterval(function(){var f=notes[step%notes.length];tone(f,ac.currentTime,.9,.11);if(step%4==0)tone(f/2,ac.currentTime,1.6,.07);step++},420)}catch(e){}}
+
+/* sida 1 -> 2: brevet skrivs ut */
+var letter="Jag är så glad att och lära känna en vacker person som dig. Du gör mig lycklig alltid och jag är så tacksam för och kalla dig min. Jag önskar dig en fin dag. Grattis min finaste Rahaf.";
+$('b1').onclick=function(){startMusic();$('env').style.transition='transform .6s';$('env').textContent='💝';
+setTimeout(function(){show('p2');var i=0,t=$('txt');
+var iv=setInterval(function(){t.textContent=letter.slice(0,++i);
+if(i>=letter.length){clearInterval(iv);document.querySelector('.cur').style.display='none';var b=$('b2');b.style.visibility='visible';b.classList.add('pulse')}},45)},500)};
+$('b2').onclick=function(){show('p3')};
+
+/* nej-knappen går inte att trycka på */
+var no=$('no');
+function dodge(e){if(e){e.preventDefault();e.stopPropagation()}
+no.style.position='fixed';var w=no.offsetWidth,h=no.offsetHeight;
+no.style.left=Math.random()*(innerWidth-w-20)+10+'px';no.style.top=Math.random()*(innerHeight-h-40)+20+'px';
+var m=['Nej 😠','Nej? 🥺','Nope 😤','Försök igen 😜','Aldrig 🙈'];no.textContent=m[Math.floor(Math.random()*m.length)]}
+['mouseenter','touchstart','pointerdown','click','focus'].forEach(function(ev){no.addEventListener(ev,dodge,{passive:false})});
+
+/* ja: konfetti + hjärtregn */
+function rain(){var em=['❤️','💖','💕','💗','💘','🌸','✨'],cols=['#ff4f8b','#ffb199','#c9a7ff','#fff','#ffd166'];
+for(var i=0;i<50;i++){(function(i){setTimeout(function(){var s=document.createElement('div');s.className='fx fall';
+if(i%3){s.textContent=em[i%em.length];s.style.fontSize=16+Math.random()*28+'px'}
+else{s.style.width='10px';s.style.height='14px';s.style.background=cols[i%cols.length];s.style.borderRadius='2px'}
+s.style.left=Math.random()*100+'vw';s.style.animationDuration=3+Math.random()*3+'s';document.body.appendChild(s);
+setTimeout(function(){s.remove()},6500)},i*90)})(i)}}
+$('yes').onclick=function(e){burst(e.clientX,e.clientY,24,['💖','✨','🎉','💕'],200);show('p4');rain();setInterval(rain,5000);
+if(playing)[523,659,784,1047].forEach(function(f,i){tone(f,ac.currentTime+i*.12,1.2,.12)})};
+</script>
+</body>
+</html>
